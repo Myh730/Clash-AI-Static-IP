@@ -1,0 +1,26 @@
+# Local settings, logs, backups and credentials
+.env
+.env.*
+*.log
+*.transcript
+*.bak
+*.tmp
+*.local.js
+*.yaml
+*.yml
+!/.github/workflows/*.yml
+[Ss]cript.js
+settings.json
+profiles/
+backup/
+*-backup*/
+hosts
+*.pem
+*.key
+*.pfx
+*.docx
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
