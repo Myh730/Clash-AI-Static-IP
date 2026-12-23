@@ -2,7 +2,7 @@
 
 > **读者**：AI 助手，以及照着做的使用者。
 > **用途**：一个没有任何对话背景的 AI 助手读完本手册，就能在符合条件的电脑上完成配置、验收和后续更换。
-> **项目**：[Myh730/clash-static-exit](https://github.com/Myh730/clash-static-exit) · [验收清单](../references/verification.md) · [故障排查](../references/troubleshooting.md)
+> **项目**：[Myh730/Clash-AI-Static-IP](https://github.com/Myh730/Clash-AI-Static-IP) · [验收清单](../references/verification.md) · [故障排查](../references/troubleshooting.md)
 >
 > 在仓库根目录运行命令。初次试用先执行 `node --test`，无需真实凭据。仓库内只保留空白模板，已填好的脚本必须另存到仓库外。
 
@@ -100,7 +100,7 @@ Clash 通过 `dialer-proxy` 设置实现这种两跳连接。指定的服务走�
 
 首次配置按 1 到 9 的顺序做。之后每月更换代理 IP 时，只需要做第 5 节的短流程。
 
-**关于配套技能包。** 本文的命令以技能包 `clash-static-exit` 为准，命令里的 `scripts/` 指技能包目录下的 `scripts` 文件夹。没有技能包时，按每一步里「没有技能包时」的说明手工完成，所需的 Clash 脚本模板在附录 B。
+**关于配套技能包。** 本文的命令以技能包 `clash-ai-static-ip` 为准，命令里的 `scripts/` 指技能包目录下的 `scripts` 文件夹。没有技能包时，按每一步里「没有技能包时」的说明手工完成，所需的 Clash 脚本模板在附录 B。
 
 ---
 

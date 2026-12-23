@@ -1,9 +1,11 @@
-# clash-static-exit
+# Clash-AI-Static-IP
 
-[![Offline checks](https://github.com/Myh730/clash-static-exit/actions/workflows/test.yml/badge.svg)](https://github.com/Myh730/clash-static-exit/actions/workflows/test.yml)
+[![Offline checks](https://github.com/Myh730/Clash-AI-Static-IP/actions/workflows/test.yml/badge.svg)](https://github.com/Myh730/Clash-AI-Static-IP/actions/workflows/test.yml)
 [![MIT](https://img.shields.io/badge/license-MIT-246b50)](LICENSE)
 
-在 Windows 上给 Claude 及其登录域名指定固定出口 IP。即使 Clash Verge Rev 切换了前置节点，最后一跳仍使用你配置的静态代理。
+**AI 静态 IP 出口与防直连工具箱**
+
+在 Windows 上通过 Clash Verge Rev 为 Claude 配置固定出口，也可按需加入 ChatGPT、Gemini 等服务。即使切换前置节点，最后一跳仍使用你指定的静态代理。
 
 [中文操作手册](docs/静态IP出口操作手册.md) · [分流规则](references/clash-script.md) · [验收清单](references/verification.md) · [故障排查](references/troubleshooting.md) · [回滚](references/backup-and-rollback.md)
 
@@ -26,8 +28,8 @@ YouTube 请求 ──→  Clash  ──→  普通节点        ─────�
 只需 Git 和 Node.js 22 或 24。测试使用虚构的节点和保留地址，下载代码后可以断网运行。无需购买代理、安装依赖或以管理员身份运行。
 
 ```powershell
-git clone https://github.com/Myh730/clash-static-exit.git
-cd clash-static-exit
+git clone https://github.com/Myh730/Clash-AI-Static-IP.git
+cd Clash-AI-Static-IP
 node --test
 ```
 
@@ -55,9 +57,15 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/proxy-qualify.ps
 
 ### 作为 Agent Skill 使用
 
-把仓库放到助手的技能目录，例如 `~/.claude/skills/clash-static-exit/`。阅读 [SKILL.md](SKILL.md) 后，可以这样开始：
+将仓库放到助手的技能目录，文件夹名使用小写的 `clash-ai-static-ip`，与 [SKILL.md](SKILL.md) 中的名称保持一致。以 Claude Code 为例。
 
-> 请用 clash-static-exit 检查当前配置。先报告分流、出口和防火墙状态，等我确认后再修改系统设置。
+```powershell
+git clone https://github.com/Myh730/Clash-AI-Static-IP.git "$HOME/.claude/skills/clash-ai-static-ip"
+```
+
+安装后可以这样开始。
+
+> 请用 clash-ai-static-ip 检查当前配置。先报告分流、出口和防火墙状态，等我确认后再修改系统设置。
 
 ## 使用边界
 

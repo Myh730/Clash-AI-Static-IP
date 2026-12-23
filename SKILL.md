@@ -1,9 +1,9 @@
 ---
-name: clash-static-exit
+name: clash-ai-static-ip
 description: 在 Windows + Clash Verge Rev 上为 Claude（可选其他 AI 服务）配置固定静态出口 IP，并安装防直连开关（Kill Switch）时使用。覆盖只读环境检查、备份、静态代理体检、Clash 扩展脚本、Windows 防火墙 / hosts / WebRTC 防泄露、Claude Code 代理、验收、分流范围变更与回滚、故障排查。触发场景：静态 IP、静态出口、出口 IP 不固定、防直连、Kill Switch、WebRTC 或 DNS 泄露、Clash Verge 配置、Claude 连接失败或反复重连。
 ---
 
-# Claude 静态出口与防直连（Windows + Clash Verge Rev）
+# AI 静态 IP 出口与防直连工具箱（Windows + Clash Verge Rev）
 
 ## 目标
 
